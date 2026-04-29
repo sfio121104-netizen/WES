@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Van Tien - Personal Website</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #222; }
+    header { background: linear-gradient(135deg, #2b6cb0, #6b46c1); color: white; padding: 60px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 42px; }
+    header p { font-size: 18px; margin-top: 10px; }
+    nav { background: white; padding: 12px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.08); position: sticky; top: 0; }
+    nav a { margin: 0 14px; color: #2b6cb0; text-decoration: none; font-weight: bold; }
+    section { max-width: 900px; margin: 30px auto; background: white; padding: 28px; border-radius: 18px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+    h2 { color: #2b6cb0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card { background: #edf2f7; padding: 18px; border-radius: 14px; }
+    footer { text-align: center; padding: 24px; color: #666; }
+    button { background: #2b6cb0; color: white; border: none; padding: 12px 18px; border-radius: 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nguyen Van Tien</h1>
+    <p>Global Culture Management Student</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#goals">Goals</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello. My name is Nguyen Van Tien. I am a student in the Department of Global Culture Management. This simple website was created as a Web Programming midterm alternative assignment using ChatGPT, VS Code, HTML, CSS, and GitHub Pages.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="cards">
+      <div class="card"><h3>HTML</h3><p>I can create the structure of a webpage.</p></div>
+      <div class="card"><h3>CSS</h3><p>I can design colors, spacing, and layouts.</p></div>
+      <div class="card"><h3>GitHub Pages</h3><p>I can publish a simple website online.</p></div>
+    </div>
+  </section>
+
+  <section id="goals">
+    <h2>Learning Goals</h2>
+    <ul>
+      <li>Understand basic web page structure.</li>
+      <li>Use VS Code to edit webpage code.</li>
+      <li>Deploy a website using GitHub Pages.</li>
+    </ul>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Student ID: 202539472</p>
+    <p>Department: Global Culture Management</p>
+  </section>
+
+  <footer>
+    <p>2026 Web Programming Assignment</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').innerText = 'Thank you for visiting my website!';
+    }
+  </script>
+</body>
+</html>
